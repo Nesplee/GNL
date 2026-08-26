@@ -122,11 +122,11 @@ GNL/
 <h2 align="center">Function Reference</h2>
 
 <table width="100%">
-<tr><th width="24%">Function</th><th>Purpose</th></tr>
+<tr><th width="24%">Function</th><th>Purpose<img src=".assets/spacer.png" width="900" height="1" alt="" /></th></tr>
 <tr><td colspan="2" align="right"><img src=".assets/badges/core.png" height="22" alt="Core (Mandatory)" /></td></tr>
 <tr><td align="center"><a href="get_next_line.c"><code>get_next_line</code></a></td><td>Reads and returns the next line from a single file descriptor</td></tr>
-<tr><td align="center"><code>read_to_buffer</code></td><td>Appends one more chunk of <code>read</code> output to the static buffer</td></tr>
-<tr><td align="center"><code>extract_line</code></td><td>Splits the buffer into the line to return and the leftover to keep</td></tr>
+<tr><td align="center"><a href="get_next_line.c"><code>read_to_buffer</code></a></td><td>Appends one more chunk of <code>read</code> output to the static buffer</td></tr>
+<tr><td align="center"><a href="get_next_line.c"><code>extract_line</code></a></td><td>Splits the buffer into the line to return and the leftover to keep</td></tr>
 
 <tr><td colspan="2" align="right"><img src=".assets/badges/multi-fd.png" height="22" alt="Multi-FD (Bonus)" /></td></tr>
 <tr><td align="center"><a href="get_next_line_bonus.c"><code>get_next_line</code></a></td><td>Same logic, indexed by <code>fd</code> across up to <code>MAX_FD</code> descriptors</td></tr>
@@ -144,7 +144,7 @@ GNL/
 <h2 align="center">Skills Developed</h2>
 
 <table width="100%">
-<tr><th>Learning Outcome</th><th width="28%">Piscine Skill Area</th></tr>
+<tr><th>Learning Outcome<img src=".assets/spacer.png" width="900" height="1" alt="" /></th><th width="28%">Piscine Skill Area</th></tr>
 <tr><td>Static variables and state persisting across function calls</td><td align="center">Algorithms & AI</td></tr>
 <tr><td>Reading file descriptors through fixed-size buffered reads</td><td align="center">Unix</td></tr>
 <tr><td>Manual memory management without leaking on any code path</td><td align="center">Imperative Programming</td></tr>
